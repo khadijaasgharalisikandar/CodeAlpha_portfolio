@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khadija Asghar — Web Developer</title>
+<meta name="description" content="Portfolio of Khadija Asghar Ali Sikandar — Computer Science graduate, front-end web developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="nav" id="nav">
+  <a href="#home" class="nav__logo"><span class="nav__bracket">&lt;</span>Khadija<span class="nav__bracket">/&gt;</span></a>
+  <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav__links" id="navLinks">
+    <li><a href="#about" class="nav__link">01 · About</a></li>
+    <li><a href="#skills" class="nav__link">02 · Skills</a></li>
+    <li><a href="#projects" class="nav__link">03 · Projects</a></li>
+    <li><a href="#resume" class="nav__link">04 · Resume</a></li>
+    <li><a href="#contact" class="nav__link nav__link--cta">05 · Contact</a></li>
+  </ul>
+</nav>
+
+<!-- ===== HERO — code editor window ===== -->
+<header class="hero" id="home">
+  <div class="hero__glow"></div>
+  <div class="hero__orb hero__orb--1"></div>
+  <div class="hero__orb hero__orb--2"></div>
+  <div class="hero__orb hero__orb--3"></div>
+  <span class="floaty floaty--1">&lt;/&gt;</span>
+  <span class="floaty floaty--2">{ }</span>
+  <span class="floaty floaty--3">CSS</span>
+  <span class="floaty floaty--4">JS</span>
+
+  <div class="editor" data-animate>
+    <div class="editor__titlebar">
+      <span class="dot dot--red"></span>
+      <span class="dot dot--yellow"></span>
+      <span class="dot dot--green"></span>
+      <span class="editor__filename">about-khadija.js</span>
+    </div>
+    <div class="editor__body">
+      <pre class="editor__code"><code><span class="ln">1</span><span class="tok-kw">const</span> <span class="tok-var">developer</span> <span class="tok-op">=</span> <span class="tok-punc">{</span>
+<span class="ln">2</span>  <span class="tok-key">name:</span> <span class="tok-str">"Khadija Asghar Ali Sikandar"</span><span class="tok-punc">,</span>
+<span class="ln">3</span>  <span class="tok-key">role:</span> <span class="tok-str">"Front-End Web Developer"</span><span class="tok-punc">,</span>
+<span class="ln">4</span>  <span class="tok-key">education:</span> <span class="tok-str">"BS Computer Science, GCWUF"</span><span class="tok-punc">,</span>
+<span class="ln">5</span>  <span class="tok-key">status:</span> <span class="tok-str">"Final semester — graduating soon"</span><span class="tok-punc">,</span>
+<span class="ln">6</span>  <span class="tok-key">passion:</span> <span class="tok-str">"Building clean, usable interfaces"</span><span class="tok-punc">,</span>
+<span class="ln">7</span>  <span class="tok-key">currentlyLearning:</span> <span class="tok-punc">[</span><span class="tok-str">"WordPress"</span><span class="tok-punc">,</span> <span class="tok-str">"React"</span><span class="tok-punc">]</span>
+<span class="ln">8</span><span class="tok-punc">};</span></code></pre>
+      <div class="editor__cursorline"><span class="blink">|</span></div>
+    </div>
+  </div>
+
+  <div class="hero__text" data-animate>
+    <p class="eyebrow">Hi, I'm</p>
+    <h1 class="hero__title">Khadija<br>Asghar</h1>
+    <p class="hero__subtitle">Front-end web developer turning ideas into clean, working interfaces.</p>
+    <div class="hero__actions">
+      <a href="#projects" class="btn btn--primary">See my work</a>
+      <a href="#contact" class="btn btn--ghost">Get in touch</a>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span>scroll</span>
+    <span class="scroll-cue__line"></span>
+  </a>
+</header>
+
+<main>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="section" id="about" data-animate>
+    <p class="section__eyebrow">// 01</p>
+    <h2 class="section__title">About</h2>
+    <div class="about">
+      <p class="about__text">
+        I'm a Computer Science graduate from <strong>Government College Women University, Faisalabad</strong>,
+        with a strong interest in front-end web development. I enjoy taking a design idea and turning it into
+        a working interface — clean layouts, thoughtful color, and code that's easy to read and maintain.
+      </p>
+      <p class="about__text">
+        I've been building hands-on projects to sharpen my HTML, CSS, and JavaScript fundamentals — from
+        interactive calculators to full page layouts — and I'm currently exploring <strong>WordPress</strong>
+        to broaden how I can build and ship real websites.
+      </p>
+      <div class="about__stats">
+        <div class="stat">
+          <span class="stat__num">2026</span>
+          <span class="stat__label">Graduating</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">CS</span>
+          <span class="stat__label">Degree Field</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">GCWUF</span>
+          <span class="stat__label">University</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="section section--alt" id="skills" data-animate>
+    <p class="section__eyebrow">// 02</p>
+    <h2 class="section__title">Skills</h2>
+    <p class="section__intro">Technologies I use and I'm currently learning, grouped like a tech stack.</p>
+
+    <div class="skills">
+      <div class="skill-group">
+        <h3 class="skill-group__title">Core</h3>
+        <div class="tags">
+          <span class="tag tag--html">HTML5</span>
+          <span class="tag tag--css">CSS3</span>
+          <span class="tag tag--js">JavaScript</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group__title">Concepts</h3>
+        <div class="tags">
+          <span class="tag">Responsive Design</span>
+          <span class="tag">DOM Manipulation</span>
+          <span class="tag">Git &amp; GitHub</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3 class="skill-group__title">Currently learning</h3>
+        <div class="tags">
+          <span class="tag tag--learning">WordPress</span>
+          <span class="tag tag--learning">React</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="section" id="projects" data-animate>
+    <p class="section__eyebrow">// 03</p>
+    <h2 class="section__title">Projects</h2>
+    <p class="section__intro">A selection of things I've built while learning front-end development.</p>
+
+    <div class="projects">
+      <article class="project-card">
+        <div class="project-card__window">
+          <div class="project-card__titlebar">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
+            <span class="editor__filename">amber-calculator</span>
+          </div>
+          <div class="project-card__preview project-card__preview--calc">
+            <div class="mini-calc">
+              <div class="mini-calc__screen">128</div>
+              <div class="mini-calc__keys">
+                <span>7</span><span>8</span><span>9</span><span class="op">÷</span>
+                <span>4</span><span>5</span><span>6</span><span class="op">×</span>
+                <span>1</span><span>2</span><span>3</span><span class="op">−</span>
+                <span>0</span><span>.</span><span class="eq">=</span><span class="op">+</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title">Amber Calculator</h3>
+          <p class="project-card__desc">
+            A retro, LED-style calculator built with vanilla HTML, CSS, and JavaScript. Supports
+            chained operations, full keyboard control, and a real-time glowing display.
+          </p>
+          <ul class="project-card__tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="https://github.com/khadijaasgharalisikandar/CodeAlpha_amber-Calculator" target="_blank" rel="noopener" class="link-btn">View Code →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-card__window">
+          <div class="project-card__titlebar">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
+            <span class="editor__filename">lumen-gallery</span>
+          </div>
+          <div class="project-card__preview project-card__preview--gallery">
+            <div class="mini-gallery">
+              <span class="mini-gallery__tile mini-gallery__tile--1"></span>
+              <span class="mini-gallery__tile mini-gallery__tile--2"></span>
+              <span class="mini-gallery__tile mini-gallery__tile--3"></span>
+              <span class="mini-gallery__tile mini-gallery__tile--4"></span>
+              <span class="mini-gallery__tile mini-gallery__tile--5"></span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title">Lumen — Image Gallery</h3>
+          <p class="project-card__desc">
+            An editorial-style photo gallery with category filters, a lightbox viewer, and
+            a personal photo upload feature saved right in the browser.
+          </p>
+          <ul class="project-card__tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="https://github.com/khadijaasgharalisikandar/CodeAlpha_image_gallery" target="_blank" rel="noopener" class="link-btn">View Code →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--soon">
+        <div class="project-card__window">
+          <div class="project-card__titlebar">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
+            <span class="editor__filename">music-player</span>
+          </div>
+          <div class="project-card__preview project-card__preview--soon">
+            <span class="soon-badge">Planned</span>
+          </div>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title">Music Player</h3>
+          <p class="project-card__desc">
+            A JavaScript-powered music player with play/pause/skip controls, progress bar, and volume control.
+          </p>
+          <ul class="project-card__tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== RESUME ===== -->
+  <section class="section section--alt" id="resume" data-animate>
+    <p class="section__eyebrow">// 04</p>
+    <h2 class="section__title">Resume</h2>
+
+    <div class="timeline">
+      <div class="timeline__item">
+        <div class="timeline__marker"></div>
+        <div class="timeline__content">
+          <h3 class="timeline__title">BS Computer Science</h3>
+          <p class="timeline__meta">Government College Women University, Faisalabad · Final Semester</p>
+          <p class="timeline__desc">Completed coursework in programming fundamentals, web technologies, and software development, alongside self-directed front-end projects.</p>
+        </div>
+      </div>
+      <div class="timeline__item">
+        <div class="timeline__marker"></div>
+        <div class="timeline__content">
+          <h3 class="timeline__title">Web Development — Self-taught &amp; Internship Projects</h3>
+          <p class="timeline__meta">Ongoing</p>
+          <p class="timeline__desc">Building real projects (calculators, UI layouts, interactive components) to strengthen HTML, CSS, and JavaScript, with WordPress as a current focus.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="resume__note">A downloadable CV will be added here soon.</p>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section section--contact" id="contact" data-animate>
+    <p class="section__eyebrow">// 05</p>
+    <h2 class="section__title">Let's connect</h2>
+    <p class="section__intro">Open to internships and front-end opportunities — feel free to reach out.</p>
+
+    <div class="contact-links">
+      <a href="mailto:khadijaasgharalisikandar@gmail.com" class="contact-card">
+        <span class="contact-card__label">Email</span>
+        <span class="contact-card__value">khadijaasgharalisikandar@gmail.com</span>
+      </a>
+      <a href="https://github.com/khadijaasgharalisikandar" target="_blank" rel="noopener" class="contact-card">
+        <span class="contact-card__label">GitHub</span>
+        <span class="contact-card__value">@khadijaasgharalisikandar</span>
+      </a>
+      <a href="https://www.linkedin.com/in/khadija-asghar-ali-sikandar-577a88378" target="_blank" rel="noopener" class="contact-card">
+        <span class="contact-card__label">LinkedIn</span>
+        <span class="contact-card__value">khadija-asghar-ali-sikandar</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Designed &amp; built by Khadija Asghar Ali Sikandar</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
